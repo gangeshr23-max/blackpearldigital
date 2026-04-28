@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Insights — Industrial AI &amp; Predictive Maintenance | Black Pearl Digital</title>
+  <meta name="description" content="Technical guides, case studies and trend analysis for plant managers, maintenance engineers and digital transformation leaders in Mexican manufacturing." />
+  <link rel="canonical" href="https://blackpearldigital.mx/en/pages/blog.html" />
+  <link rel="alternate" hreflang="es-MX" href="https://blackpearldigital.mx/pages/blog.html" />
+  <link rel="alternate" hreflang="en-US" href="https://blackpearldigital.mx/en/pages/blog.html" />
+  <link rel="alternate" hreflang="x-default" href="https://blackpearldigital.mx/pages/blog.html" />
+  <link rel="preconnect" href="https://api.fontshare.com" />
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-grotesk@400,500,600,700&f[]=satoshi@400,500,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../css/tokens.css" />
+  <link rel="stylesheet" href="../../css/base.css" />
+  <link rel="stylesheet" href="../../css/components.css" />
+  <script>((function(){if(matchMedia('(prefers-color-scheme:dark)').matches)document.documentElement.setAttribute('data-theme','dark');else document.documentElement.setAttribute('data-theme','light');})();</script>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+  <script src="../../js/main.js" defer></script>
+  <style>
+    .featured-post { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-10); align-items: center; background: var(--color-surface-2); border: 1px solid var(--color-border); border-radius: var(--radius-xl); overflow: hidden; margin-bottom: var(--space-16); }
+    @media (max-width: 768px) { .featured-post { grid-template-columns: 1fr; } }
+    .featured-post-image { background: linear-gradient(135deg, var(--color-navy) 0%, #0a2540 50%, #0e4d6b 100%); aspect-ratio: 4/3; display: flex; align-items: center; justify-content: center; }
+    .featured-post-content { padding: var(--space-8); }
+    .blog-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: var(--space-6); }
+    .blog-card { background: var(--color-surface-2); border: 1px solid var(--color-border); border-radius: var(--radius-lg); overflow: hidden; transition: box-shadow var(--transition-smooth), transform var(--transition-smooth); display: flex; flex-direction: column; }
+    .blog-card:hover { box-shadow: var(--shadow-glow); transform: translateY(-4px); }
+    .blog-card-image { background: linear-gradient(135deg, var(--color-navy) 0%, #0a2540 100%); aspect-ratio: 16/9; display: flex; align-items: center; justify-content: center; }
+    .blog-card-content { padding: var(--space-6); flex: 1; display: flex; flex-direction: column; }
+    .blog-card-meta { display: flex; gap: var(--space-3); align-items: center; margin-bottom: var(--space-3); }
+    .blog-tag { font-size: 11px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--color-primary); background: var(--color-primary-highlight); padding: 0.2em 0.6em; border-radius: var(--radius-sm); }
+    .blog-date { font-size: var(--text-xs); color: var(--color-text-faint); }
+    .blog-card-title { font-family: var(--font-display); font-weight: 700; font-size: var(--text-base); line-height: 1.4; margin-bottom: var(--space-3); color: var(--color-text); }
+    .blog-card-excerpt { font-size: var(--text-sm); color: var(--color-text-muted); line-height: 1.6; flex: 1; }
+    .blog-card-link { margin-top: var(--space-4); font-size: var(--text-sm); font-weight: 600; color: var(--color-primary); display: inline-flex; align-items: center; gap: var(--space-2); }
+    .newsletter-form { display: flex; gap: var(--space-3); flex-wrap: wrap; }
+    .newsletter-input { flex: 1; min-width: 200px; padding: var(--space-3) var(--space-4); background: var(--color-surface-offset); border: 1px solid var(--color-border); border-radius: var(--radius-md); color: var(--color-text); font-size: var(--text-sm); font-family: var(--font-body); }
+    .newsletter-input::placeholder { color: var(--color-text-faint); }
+    .newsletter-input:focus { outline: 2px solid var(--color-primary); outline-offset: 2px; border-color: var(--color-primary); }
+  </style>
+</head>
+<body>
+
+<header class="site-header" role="banner">
+  <div class="container">
+    <nav class="nav" aria-label="Main navigation">
+      <a href="../index.html" class="nav-logo" aria-label="Black Pearl Digital — Home">
+        <svg width="34" height="34" viewBox="0 0 34 34" fill="none" aria-hidden="true">
+          <defs><radialGradient id="pg4" cx="35%" cy="35%" r="65%"><stop offset="0%" stop-color="#22d4ea"/><stop offset="60%" stop-color="#00b4c8"/><stop offset="100%" stop-color="#006d82"/></radialGradient></defs>
+          <circle cx="17" cy="17" r="17" fill="#060D1F"/>
+          <circle cx="17" cy="17" r="11" fill="url(#pg4)" opacity="0.9"/>
+          <circle cx="13.5" cy="13" r="3.5" fill="rgba(255,255,255,0.35)"/>
+          <circle cx="17" cy="17" r="5" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+        </svg>
+        <span>Black Pearl<span style="color:var(--color-primary)">.</span></span>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="blog.html">Insights</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="../../pages/blog.html" class="lang-toggle" aria-label="Switch to Spanish">
+          <span class="lang-toggle-option">EN</span>
+          <span class="lang-toggle-divider">|</span>
+          <span class="lang-toggle-option lang-toggle-option--inactive">ES</span>
+        </a>
+        <button class="nav-theme-toggle" data-theme-toggle aria-label="Toggle dark/light mode">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a href="contact.html" class="btn btn--primary">Request Pilot</a>
+      </div>
+      <button class="nav-hamburger" aria-label="Open navigation menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </nav>
+  </div>
+  <nav class="mobile-nav container" aria-label="Mobile navigation" style="display:none">
+    <a href="../index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="about.html">About</a>
+    <a href="blog.html">Insights</a>
+    <a href="contact.html">Contact</a>
+    <a href="../../pages/blog.html" style="font-size:var(--text-sm);color:var(--color-text-muted);">🌐 Ver en Español</a>
+    <a href="contact.html" class="btn btn--primary">Request Pilot</a>
+  </nav>
+</header>
+
+<main id="main-content">
+
+<section class="page-hero" aria-labelledby="page-hero-heading">
+  <div class="page-hero-bg" aria-hidden="true"></div>
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">Insights</span>
+    </nav>
+    <div class="eyebrow" style="color:var(--color-primary)">Knowledge Hub</div>
+    <h1 id="page-hero-heading">Industrial AI &amp; Manufacturing 4.0 Insights</h1>
+    <p class="page-hero-description">Technical guides, case studies and trend analysis for plant managers, maintenance engineers and digital transformation leaders in Mexico.</p>
+  </div>
+</section>
+
+<section class="section section--alt" aria-labelledby="blog-heading">
+  <div class="container">
+
+    <!-- Featured Post -->
+    <div class="featured-post animate-in">
+      <div class="featured-post-image">
+        <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="rgba(0,180,200,0.4)" stroke-width="1" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 9l-5 5-2-2-4 4"/></svg>
+      </div>
+      <div class="featured-post-content">
+        <div style="display:flex;gap:var(--space-3);align-items:center;margin-bottom:var(--space-4);">
+          <span style="background:var(--color-primary);color:var(--color-navy);font-size:11px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;padding:0.3em 0.8em;border-radius:var(--radius-sm);">
+            <i data-lucide="star" style="width:10px;height:10px;vertical-align:middle;" aria-hidden="true"></i>
+            Featured Article
+          </span>
+          <span class="blog-tag">Predictive Maintenance</span>
+          <span class="blog-date">March 2026</span>
+        </div>
+        <h2 style="font-size:var(--text-2xl);margin-bottom:var(--space-4);">The Definitive Guide to Predictive Maintenance for Mexican Manufacturers</h2>
+        <p style="color:var(--color-text-muted);line-height:1.7;margin-bottom:var(--space-6);">Everything a plant manager needs to know before investing in PdM: technology selection, sensor instrumentation, ROI calculation, implementation timeline and avoiding the most common failure modes. Based on real deployments in Jalisco.</p>
+        <a href="contact.html" class="btn btn--primary">Read the Guide →</a>
+      </div>
+    </div>
+
+    <!-- Blog Grid -->
+    <h2 id="blog-heading" class="visually-hidden">All Articles</h2>
+    <div class="blog-grid">
+
+      <article class="blog-card animate-in">
+        <div class="blog-card-image">
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(0,180,200,0.35)" stroke-width="1.2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+        </div>
+        <div class="blog-card-content">
+          <div class="blog-card-meta">
+            <span class="blog-tag">Industry 4.0</span>
+            <span class="blog-date">Feb 2026</span>
+          </div>
+          <h3 class="blog-card-title">OEE vs. TEEP: Which Manufacturing KPI Should You Optimize First?</h3>
+          <p class="blog-card-excerpt">Plant managers often confuse OEE with TEEP — and make investment decisions based on the wrong number. Here's how to choose the right target metric for your specific situation.</p>
+          <a href="contact.html" class="blog-card-link">Read article <i data-lucide="arrow-right" style="width:14px;height:14px;" aria-hidden="true"></i></a>
+        </div>
+      </article>
+
+      <article class="blog-card animate-in delay-1">
+        <div class="blog-card-image">
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(0,180,200,0.35)" stroke-width="1.2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+        </div>
+        <div class="blog-card-content">
+          <div class="blog-card-meta">
+            <span class="blog-tag">IIoT</span>
+            <span class="blog-date">Jan 2026</span>
+          </div>
+          <h3 class="blog-card-title">OPC-UA vs. MODBUS: Choosing the Right Protocol for Your Plant</h3>
+          <p class="blog-card-excerpt">A practical guide to industrial communication protocols. When MODBUS is enough, when to invest in OPC-UA, and what MQTT adds to the equation for cloud-connected plants.</p>
+          <a href="contact.html" class="blog-card-link">Read article <i data-lucide="arrow-right" style="width:14px;height:14px;" aria-hidden="true"></i></a>
+        </div>
+      </article>
+
+      <article class="blog-card animate-in delay-2">
+        <div class="blog-card-image">
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(0,180,200,0.35)" stroke-width="1.2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+        </div>
+        <div class="blog-card-content">
+          <div class="blog-card-meta">
+            <span class="blog-tag">Industrial AI</span>
+            <span class="blog-date">Dec 2025</span>
+          </div>
+          <h3 class="blog-card-title">Edge vs. Cloud for Industrial AI: The Decision Framework No One Is Talking About</h3>
+          <p class="blog-card-excerpt">Most vendors push cloud-first because it's easier to sell. The reality of plant-floor connectivity in Mexico means edge inference is often the right architectural choice.</p>
+          <a href="contact.html" class="blog-card-link">Read article <i data-lucide="arrow-right" style="width:14px;height:14px;" aria-hidden="true"></i></a>
+        </div>
+      </article>
+
+      <article class="blog-card animate-in">
+        <div class="blog-card-image">
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(0,180,200,0.35)" stroke-width="1.2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <div class="blog-card-content">
+          <div class="blog-card-meta">
+            <span class="blog-tag">Automotive</span>
+            <span class="blog-date">Nov 2025</span>
+          </div>
+          <h3 class="blog-card-title">Predictive Maintenance for Tier 1 Automotive Suppliers in Jalisco: A Practical Guide</h3>
+          <p class="blog-card-excerpt">Jalisco's automotive cluster has unique requirements — JIT production schedules, strict OEM SLAs, and legacy equipment. Here's how PdM fits into that environment.</p>
+          <a href="contact.html" class="blog-card-link">Read article <i data-lucide="arrow-right" style="width:14px;height:14px;" aria-hidden="true"></i></a>
+        </div>
+      </article>
+
+      <article class="blog-card animate-in delay-1">
+        <div class="blog-card-image">
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(0,180,200,0.35)" stroke-width="1.2" aria-hidden="true"><path d="M9 19v-6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2zm0 0V9a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v10m-6 0a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2m0 0V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-2a2 2 0 0 1-2-2z"/></svg>
+        </div>
+        <div class="blog-card-content">
+          <div class="blog-card-meta">
+            <span class="blog-tag">ROI</span>
+            <span class="blog-date">Oct 2025</span>
+          </div>
+          <h3 class="blog-card-title">How to Calculate the Real ROI of a Predictive Maintenance Investment</h3>
+          <p class="blog-card-excerpt">Beyond MTBF and downtime hours — a framework for building the business case for PdM that your CFO will actually believe, with real numbers from Mexican manufacturing deployments.</p>
+          <a href="contact.html" class="blog-card-link">Read article <i data-lucide="arrow-right" style="width:14px;height:14px;" aria-hidden="true"></i></a>
+        </div>
+      </article>
+
+      <article class="blog-card animate-in delay-2">
+        <div class="blog-card-image">
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(0,180,200,0.35)" stroke-width="1.2" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <div class="blog-card-content">
+          <div class="blog-card-meta">
+            <span class="blog-tag">Team &amp; Culture</span>
+            <span class="blog-date">Sep 2025</span>
+          </div>
+          <h3 class="blog-card-title">Why Your Maintenance Team Will Love (Not Fear) AI-Powered Diagnostics</h3>
+          <p class="blog-card-excerpt">The #1 implementation barrier isn't technology — it's the maintenance team thinking AI will replace their jobs. Here's how we address that in every deployment.</p>
+          <a href="contact.html" class="blog-card-link">Read article <i data-lucide="arrow-right" style="width:14px;height:14px;" aria-hidden="true"></i></a>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- Newsletter -->
+    <div class="cta-banner animate-in" style="margin-top:var(--space-16)">
+      <div class="cta-banner-text">
+        <h2>Stay ahead of Industry 4.0</h2>
+        <p>Monthly digest of practical Industrial AI insights, case studies, and technology updates — written specifically for Mexican manufacturing. No fluff.</p>
+      </div>
+      <div class="cta-banner-actions">
+        <form class="newsletter-form" onsubmit="event.preventDefault()">
+          <input type="email" class="newsletter-input" placeholder="your@company.com" aria-label="Email address" required />
+          <button type="submit" class="btn btn--primary">Subscribe</button>
+        </form>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer" aria-label="Site footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="../index.html" class="nav-logo" style="color:#ffffff;margin-bottom:var(--space-4)">
+          <svg width="28" height="28" viewBox="0 0 34 34" fill="none" aria-hidden="true">
+            <circle cx="17" cy="17" r="17" fill="#060D1F"/>
+            <circle cx="17" cy="17" r="11" fill="#00b4c8" opacity="0.9"/>
+            <circle cx="13.5" cy="13" r="3.5" fill="rgba(255,255,255,0.35)"/>
+          </svg>
+          <span>Black Pearl<span style="color:var(--color-primary)">.</span></span>
+        </a>
+        <p class="footer-tagline">Industrial AI for the next era of Mexican manufacturing. From Guadalajara to the world.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul class="footer-links" role="list">
+          <li><a href="services.html#pdm">Predictive Maintenance</a></li>
+          <li><a href="services.html#ai">Industrial AI</a></li>
+          <li><a href="services.html#iiot">Industrial IIoT</a></li>
+          <li><a href="services.html#dt">Digital Transformation</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul class="footer-links" role="list">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="blog.html">Insights</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="footer-links" role="list">
+          <li><a href="mailto:hello@blackpearldigital.mx">hello@blackpearldigital.mx</a></li>
+          <li style="color:rgba(255,255,255,0.4);font-size:var(--text-xs);padding-top:var(--space-2);">Guadalajara, Jalisco, México</li>
+        </ul>
+        <div style="margin-top:var(--space-5)">
+          <a href="contact.html" class="btn btn--primary" style="width:100%;justify-content:center;">Request Pilot</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copyright">© 2026 Black Pearl Digital. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script data-pplx-inline-edit>
+(function(){
+  if(window===window.top)return;
+  function inlineAll(orig,clone){
+    if(orig.nodeType!==1)return;
+    try{
+      var cs=getComputedStyle(orig);
+      var t='';
+      for(var i=0;i<cs.length;i++){t+=cs[i]+':'+cs.getPropertyValue(cs[i])+';';}
+      clone.style.cssText=t;
+    }catch(e){}
+    var oc=orig.children,cc=clone.children;
+    for(var j=0;j<oc.length&&j<cc.length;j++){inlineAll(oc[j],cc[j]);}
+  }
+  function stripExternal(clone){
+    var imgs=clone.querySelectorAll('img');
+    for(var i=0;i<imgs.length;i++){
+      var s=imgs[i].getAttribute('src');
+      if(s&&!s.startsWith('data:'))imgs[i].removeAttribute('src');
+    }
+    var all=clone.querySelectorAll('*');
+    for(var i=0;i<all.length;i++){
+      var st=all[i].style.cssText;
+      if(st&&st.indexOf('url(')>=0){
+        all[i].style.cssText=st.replace(/url\(["']?(?!data:)[^)"']*["']?\)/gi,'none');
+      }
+    }
+  }
+  var scrollRaf=0;
+  function emitScroll(){
+    scrollRaf=0;
+    var x=window.scrollX||window.pageXOffset||0;
+    var y=window.scrollY||window.pageYOffset||0;
+    window.parent.postMessage({type:'INLINE_EDIT_SCROLL',scrollX:x,scrollY:y},'*');
+  }
+  window.addEventListener('scroll',function(){
+    if(scrollRaf)return;
+    scrollRaf=requestAnimationFrame(emitScroll);
+  },{passive:true,capture:true});
+  emitScroll();
+  window.addEventListener('message',function(e){
+    if(!e.data||e.data.type!=='INLINE_EDIT_CAPTURE_REQUEST')return;
+    var scrollX=window.scrollX||window.pageXOffset||0;
+    var scrollY=window.scrollY||window.pageYOffset||0;
+    var w=window.innerWidth,h=window.innerHeight;
+    try{
+      var clone=document.documentElement.cloneNode(true);
+      var rm=clone.querySelectorAll('script,link[rel="stylesheet"],style');
+      for(var i=0;i<rm.length;i++){rm[i].remove();}
+      inlineAll(document.documentElement,clone);
+      stripExternal(clone);
+      var html=new XMLSerializer().serializeToString(clone);
+      var svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+w+'" height="'+h+'">'
+        +'<foreignObject width="100%" height="100%">'
+        +'<div xmlns="http://www.w3.org/1999/xhtml" style="width:'+w+'px;height:'+h+'px;overflow:hidden">'
+        +'<div style="transform:translate(-'+scrollX+'px,-'+scrollY+'px);transform-origin:top left">'
+        +html+'</div></div></foreignObject></svg>';
+      var svgUrl='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);
+      var img=new Image();
+      img.onload=function(){
+        var c=document.createElement('canvas');c.width=w;c.height=h;
+        c.getContext('2d').drawImage(img,0,0);
+        window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:c.toDataURL('image/png'),scrollX:scrollX,scrollY:scrollY},'*');
+      };
+      img.onerror=function(){
+        window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:null,scrollX:scrollX,scrollY:scrollY},'*');
+      };
+      img.src=svgUrl;
+    }catch(err){
+      window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:null,scrollX:scrollX,scrollY:scrollY},'*');
+    }
+  });
+})();
+</script></body>
+</html>

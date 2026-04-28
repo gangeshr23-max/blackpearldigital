@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Request PdM Pilot | Black Pearl Digital Guadalajara</title>
+  <meta name="description" content="Contact Black Pearl Digital to schedule a 90-day Predictive Maintenance pilot or a diagnostic call with our engineering team in Guadalajara. US inquiries via Santech LLC welcome." />
+  <link rel="canonical" href="https://blackpearldigital.mx/en/pages/contact.html" />
+  <link rel="alternate" hreflang="es-MX" href="https://blackpearldigital.mx/pages/contact.html" />
+  <link rel="alternate" hreflang="en-US" href="https://blackpearldigital.mx/en/pages/contact.html" />
+  <link rel="alternate" hreflang="x-default" href="https://blackpearldigital.mx/pages/contact.html" />
+  <link rel="preconnect" href="https://api.fontshare.com" />
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-grotesk@400,500,600,700&f[]=satoshi@400,500,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../css/tokens.css" />
+  <link rel="stylesheet" href="../../css/base.css" />
+  <link rel="stylesheet" href="../../css/components.css" />
+  <script>((function(){if(matchMedia('(prefers-color-scheme:dark)').matches)document.documentElement.setAttribute('data-theme','dark');else document.documentElement.setAttribute('data-theme','light');})();</script>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+  <script src="../../js/main.js" defer></script>
+  <style>
+    .contact-layout { display: grid; grid-template-columns: 1fr 1.6fr; gap: clamp(var(--space-8), 5vw, var(--space-16)); align-items: start; }
+    @media (max-width: 900px) { .contact-layout { grid-template-columns: 1fr; } }
+    .contact-info-panel { position: sticky; top: 88px; }
+    .contact-method { display: flex; align-items: flex-start; gap: var(--space-4); padding: var(--space-5); background: var(--color-surface-2); border: 1px solid var(--color-border); border-radius: var(--radius-lg); margin-bottom: var(--space-4); transition: box-shadow var(--transition-smooth), transform var(--transition-smooth); }
+    .contact-method:hover { box-shadow: var(--shadow-glow); transform: translateY(-2px); }
+    .contact-method-icon { width: 44px; height: 44px; border-radius: var(--radius-md); background: var(--color-primary-highlight); color: var(--color-primary); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .contact-method-title { font-weight: 700; font-size: var(--text-sm); margin-bottom: var(--space-1); }
+    .contact-method-value { font-size: var(--text-sm); color: var(--color-text-muted); }
+    .trust-badges { display: flex; flex-direction: column; gap: var(--space-3); margin-top: var(--space-6); }
+    .trust-badge { display: flex; align-items: center; gap: var(--space-3); font-size: var(--text-sm); color: var(--color-text-muted); }
+    .trust-badge-icon { color: var(--color-primary); flex-shrink: 0; }
+    .form-card { background: var(--color-surface-2); border: 1px solid var(--color-border); border-radius: var(--radius-xl); padding: var(--space-8); }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-5); }
+    @media (max-width: 600px) { .form-row { grid-template-columns: 1fr; } }
+    .form-group { display: flex; flex-direction: column; gap: var(--space-2); margin-bottom: var(--space-5); }
+    .form-label { font-size: var(--text-sm); font-weight: 600; color: var(--color-text); }
+    .form-label span { color: var(--color-primary); }
+    .form-input, .form-select, .form-textarea { width: 100%; padding: var(--space-3) var(--space-4); background: var(--color-surface-offset); border: 1px solid var(--color-border); border-radius: var(--radius-md); color: var(--color-text); font-size: var(--text-sm); font-family: var(--font-body); transition: border-color var(--transition-interactive); }
+    .form-input::placeholder, .form-textarea::placeholder { color: var(--color-text-faint); }
+    .form-input:focus, .form-select:focus, .form-textarea:focus { outline: 2px solid var(--color-primary); outline-offset: 2px; border-color: var(--color-primary); }
+    .form-select { cursor: pointer; }
+    .form-textarea { min-height: 120px; resize: vertical; line-height: 1.6; }
+    .faq-list { display: flex; flex-direction: column; gap: var(--space-4); }
+    details { background: var(--color-surface-2); border: 1px solid var(--color-border); border-radius: var(--radius-lg); overflow: hidden; }
+    summary { padding: var(--space-5); font-weight: 600; font-size: var(--text-sm); cursor: pointer; display: flex; justify-content: space-between; align-items: center; list-style: none; color: var(--color-text); }
+    summary::-webkit-details-marker { display: none; }
+    summary i { transition: transform 0.3s ease; flex-shrink: 0; }
+    details[open] summary { border-bottom: 1px solid var(--color-border); }
+    .faq-answer { padding: var(--space-5); font-size: var(--text-sm); color: var(--color-text-muted); line-height: 1.7; }
+  </style>
+</head>
+<body>
+
+<header class="site-header" role="banner">
+  <div class="container">
+    <nav class="nav" aria-label="Main navigation">
+      <a href="../index.html" class="nav-logo" aria-label="Black Pearl Digital — Home">
+        <svg width="34" height="34" viewBox="0 0 34 34" fill="none" aria-hidden="true">
+          <defs><radialGradient id="pg5" cx="35%" cy="35%" r="65%"><stop offset="0%" stop-color="#22d4ea"/><stop offset="60%" stop-color="#00b4c8"/><stop offset="100%" stop-color="#006d82"/></radialGradient></defs>
+          <circle cx="17" cy="17" r="17" fill="#060D1F"/>
+          <circle cx="17" cy="17" r="11" fill="url(#pg5)" opacity="0.9"/>
+          <circle cx="13.5" cy="13" r="3.5" fill="rgba(255,255,255,0.35)"/>
+          <circle cx="17" cy="17" r="5" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+        </svg>
+        <span>Black Pearl<span style="color:var(--color-primary)">.</span></span>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="blog.html">Insights</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="../../pages/contact.html" class="lang-toggle" aria-label="Switch to Spanish">
+          <span class="lang-toggle-option">EN</span>
+          <span class="lang-toggle-divider">|</span>
+          <span class="lang-toggle-option lang-toggle-option--inactive">ES</span>
+        </a>
+        <button class="nav-theme-toggle" data-theme-toggle aria-label="Toggle dark/light mode">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a href="contact.html" class="btn btn--primary">Request Pilot</a>
+      </div>
+      <button class="nav-hamburger" aria-label="Open navigation menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </nav>
+  </div>
+  <nav class="mobile-nav container" aria-label="Mobile navigation" style="display:none">
+    <a href="../index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="about.html">About</a>
+    <a href="blog.html">Insights</a>
+    <a href="contact.html">Contact</a>
+    <a href="../../pages/contact.html" style="font-size:var(--text-sm);color:var(--color-text-muted);">🌐 Ver en Español</a>
+    <a href="contact.html" class="btn btn--primary">Request Pilot</a>
+  </nav>
+</header>
+
+<main id="main-content">
+
+<section class="page-hero" aria-labelledby="contact-heading">
+  <div class="page-hero-bg" aria-hidden="true"></div>
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">Contact</span>
+    </nav>
+    <div class="eyebrow" style="color:var(--color-primary)">Let's Talk</div>
+    <h1 id="contact-heading">Let's Talk About<br/>Your Plant</h1>
+    <p class="page-hero-description">Whether you're a Mexican manufacturer looking to start a pilot, or a US company interested in our Santech partnership — we'd love to hear from you.</p>
+  </div>
+</section>
+
+<section class="section section--alt" aria-label="Contact form and information">
+  <div class="container">
+    <div class="contact-layout">
+
+      <!-- LEFT: Info Panel -->
+      <div class="contact-info-panel">
+        <div class="contact-method">
+          <div class="contact-method-icon"><i data-lucide="mail" style="width:20px;height:20px;" aria-hidden="true"></i></div>
+          <div>
+            <div class="contact-method-title">Email</div>
+            <div class="contact-method-value"><a href="mailto:hello@blackpearldigital.mx" style="color:var(--color-primary)">hello@blackpearldigital.mx</a></div>
+          </div>
+        </div>
+        <div class="contact-method">
+          <div class="contact-method-icon"><i data-lucide="map-pin" style="width:20px;height:20px;" aria-hidden="true"></i></div>
+          <div>
+            <div class="contact-method-title">Office</div>
+            <div class="contact-method-value">Guadalajara, Jalisco, México</div>
+          </div>
+        </div>
+        <div class="contact-method">
+          <div class="contact-method-icon"><i data-lucide="globe" style="width:20px;height:20px;" aria-hidden="true"></i></div>
+          <div>
+            <div class="contact-method-title">US Inquiries</div>
+            <div class="contact-method-value">Via Santech Business Solutions LLC — same team, US entity.</div>
+          </div>
+        </div>
+
+        <div class="trust-badges" aria-label="Trust signals">
+          <div class="trust-badge">
+            <i data-lucide="clock" class="trust-badge-icon" style="width:16px;height:16px;" aria-hidden="true"></i>
+            <span>Response within 24 business hours</span>
+          </div>
+          <div class="trust-badge">
+            <i data-lucide="shield-check" class="trust-badge-icon" style="width:16px;height:16px;" aria-hidden="true"></i>
+            <span>No commitment on first call</span>
+          </div>
+          <div class="trust-badge">
+            <i data-lucide="users" class="trust-badge-icon" style="width:16px;height:16px;" aria-hidden="true"></i>
+            <span>You speak directly with our engineers</span>
+          </div>
+          <div class="trust-badge">
+            <i data-lucide="flag" class="trust-badge-icon" style="width:16px;height:16px;" aria-hidden="true"></i>
+            <span>Bilingual team — Spanish &amp; English</span>
+          </div>
+        </div>
+
+        <!-- FAQ -->
+        <div style="margin-top:var(--space-10)">
+          <h3 style="font-size:var(--text-base);margin-bottom:var(--space-5);">Common Questions</h3>
+          <div class="faq-list">
+            <details>
+              <summary>How does the 90-day pilot work? <i data-lucide="chevron-down" style="width:16px;height:16px;" aria-hidden="true"></i></summary>
+              <div class="faq-answer">We start with a free diagnostic call to understand your plant. Then we scope a focused pilot on 3–5 critical assets. You see real predictive alerts before committing to full deployment — typically within 60–90 days of installation.</div>
+            </details>
+            <details>
+              <summary>What industries do you serve? <i data-lucide="chevron-down" style="width:16px;height:16px;" aria-hidden="true"></i></summary>
+              <div class="faq-answer">Automotive, Food &amp; Beverage, Chemicals, Energy, Discrete Manufacturing, Metal-Mechanic, Electronics and Industrial Construction. Our models are trained on real equipment from Mexican plants in these sectors.</div>
+            </details>
+            <details>
+              <summary>Can you work with US companies? <i data-lucide="chevron-down" style="width:16px;height:16px;" aria-hidden="true"></i></summary>
+              <div class="faq-answer">Yes. US companies can engage directly through our Santech Business Solutions LLC partnership — a US-registered entity that owns the technology IP. You get the same team, same technology, with a US contract structure. Contact us to discuss your specific situation.</div>
+            </details>
+            <details>
+              <summary>Do my machines need to be new? <i data-lucide="chevron-down" style="width:16px;height:16px;" aria-hidden="true"></i></summary>
+              <div class="faq-answer">No. We work with legacy equipment regularly. Our IIoT layer adds modern sensor connectivity to older machines without requiring PLC replacement. If it vibrates, heats up, or draws current — we can monitor it.</div>
+            </details>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT: Form -->
+      <div>
+        <div class="form-card" id="form-wrapper">
+          <h2 style="font-size:var(--text-xl);margin-bottom:var(--space-2);">Request a Pilot or Diagnostic Call</h2>
+          <p style="color:var(--color-text-muted);font-size:var(--text-sm);margin-bottom:var(--space-7);">Tell us about your plant and we'll reach out within 24 hours to schedule a free diagnostic call with one of our engineers.</p>
+
+          <form class="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="first-name">First Name <span aria-hidden="true">*</span></label>
+                <input id="first-name" class="form-input" type="text" placeholder="Carlos" required autocomplete="given-name" />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="last-name">Last Name <span aria-hidden="true">*</span></label>
+                <input id="last-name" class="form-input" type="text" placeholder="Reyes" required autocomplete="family-name" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="email">Work Email <span aria-hidden="true">*</span></label>
+                <input id="email" class="form-input" type="email" placeholder="carlos@company.com" required autocomplete="email" />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="phone">Phone</label>
+                <input id="phone" class="form-input" type="tel" placeholder="+1 (555) 000-0000" autocomplete="tel" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="company">Company <span aria-hidden="true">*</span></label>
+                <input id="company" class="form-input" type="text" placeholder="Acme Manufacturing" required autocomplete="organization" />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="role">Your Role</label>
+                <input id="role" class="form-input" type="text" placeholder="Plant Manager / CTO / Director" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="industry">Industry <span aria-hidden="true">*</span></label>
+              <select id="industry" class="form-select" required>
+                <option value="" disabled selected>Select your industry</option>
+                <option value="automotive">Automotive</option>
+                <option value="food-bev">Food &amp; Beverage</option>
+                <option value="chemicals">Chemicals</option>
+                <option value="energy">Energy</option>
+                <option value="discrete">Discrete Manufacturing</option>
+                <option value="metal">Metal-Mechanic</option>
+                <option value="electronics">Electronics</option>
+                <option value="construction">Industrial Construction</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="inquiry-type">Type of Inquiry</label>
+              <select id="inquiry-type" class="form-select">
+                <option value="pilot">90-Day PdM Pilot</option>
+                <option value="diagnostic">Free Diagnostic Call</option>
+                <option value="iiot">IIoT Connectivity</option>
+                <option value="ai">Industrial AI Project</option>
+                <option value="dt">Digital Transformation Consulting</option>
+                <option value="partnership">US Partnership (Santech LLC)</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="message">Tell us about your plant and main challenge</label>
+              <textarea id="message" class="form-textarea" placeholder="Example: We have a food processing plant in CDMX with 80 employees. Our main challenge is unplanned failures in our refrigeration compressors — roughly 3 per month. We have no real-time visibility into our equipment..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--lg" style="width:100%;justify-content:center;">
+              Send Message
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+
+            <p style="font-size:var(--text-xs);color:var(--color-text-faint);margin-top:var(--space-4);text-align:center;">Your data is safe. We'll never share your information with third parties.</p>
+          </form>
+        </div>
+
+        <!-- Success state -->
+        <div id="form-success" style="display:none;" class="form-card" aria-live="polite">
+          <div style="text-align:center;padding:var(--space-10) 0;">
+            <div style="width:64px;height:64px;border-radius:50%;background:var(--color-primary-highlight);color:var(--color-primary);display:flex;align-items:center;justify-content:center;margin:0 auto var(--space-6);">
+              <i data-lucide="check" style="width:32px;height:32px;" aria-hidden="true"></i>
+            </div>
+            <h2 style="font-size:var(--text-2xl);margin-bottom:var(--space-3);">Message sent!</h2>
+            <p style="color:var(--color-text-muted);max-width:400px;margin:0 auto var(--space-8);">We'll get back to you within 24 business hours to schedule your free diagnostic call with one of our engineers.</p>
+            <a href="../index.html" class="btn btn--primary">Back to Home</a>
+          </div>
+        </div>
+        <script>
+          document.addEventListener('DOMContentLoaded', function() {
+            if (window.lucide) lucide.createIcons();
+          });
+        </script>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer" aria-label="Site footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="../index.html" class="nav-logo" style="color:#ffffff;margin-bottom:var(--space-4)">
+          <svg width="28" height="28" viewBox="0 0 34 34" fill="none" aria-hidden="true">
+            <circle cx="17" cy="17" r="17" fill="#060D1F"/>
+            <circle cx="17" cy="17" r="11" fill="#00b4c8" opacity="0.9"/>
+            <circle cx="13.5" cy="13" r="3.5" fill="rgba(255,255,255,0.35)"/>
+          </svg>
+          <span>Black Pearl<span style="color:var(--color-primary)">.</span></span>
+        </a>
+        <p class="footer-tagline">Industrial AI for the next era of Mexican manufacturing. From Guadalajara to the world.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul class="footer-links" role="list">
+          <li><a href="services.html#pdm">Predictive Maintenance</a></li>
+          <li><a href="services.html#ai">Industrial AI</a></li>
+          <li><a href="services.html#iiot">Industrial IIoT</a></li>
+          <li><a href="services.html#dt">Digital Transformation</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul class="footer-links" role="list">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="blog.html">Insights</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="footer-links" role="list">
+          <li><a href="mailto:hello@blackpearldigital.mx">hello@blackpearldigital.mx</a></li>
+          <li style="color:rgba(255,255,255,0.4);font-size:var(--text-xs);padding-top:var(--space-2);">Guadalajara, Jalisco, México</li>
+        </ul>
+        <div style="margin-top:var(--space-5)">
+          <a href="contact.html" class="btn btn--primary" style="width:100%;justify-content:center;">Request Pilot</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copyright">© 2026 Black Pearl Digital. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script data-pplx-inline-edit>
+(function(){
+  if(window===window.top)return;
+  function inlineAll(orig,clone){
+    if(orig.nodeType!==1)return;
+    try{
+      var cs=getComputedStyle(orig);
+      var t='';
+      for(var i=0;i<cs.length;i++){t+=cs[i]+':'+cs.getPropertyValue(cs[i])+';';}
+      clone.style.cssText=t;
+    }catch(e){}
+    var oc=orig.children,cc=clone.children;
+    for(var j=0;j<oc.length&&j<cc.length;j++){inlineAll(oc[j],cc[j]);}
+  }
+  function stripExternal(clone){
+    var imgs=clone.querySelectorAll('img');
+    for(var i=0;i<imgs.length;i++){
+      var s=imgs[i].getAttribute('src');
+      if(s&&!s.startsWith('data:'))imgs[i].removeAttribute('src');
+    }
+    var all=clone.querySelectorAll('*');
+    for(var i=0;i<all.length;i++){
+      var st=all[i].style.cssText;
+      if(st&&st.indexOf('url(')>=0){
+        all[i].style.cssText=st.replace(/url\(["']?(?!data:)[^)"']*["']?\)/gi,'none');
+      }
+    }
+  }
+  var scrollRaf=0;
+  function emitScroll(){
+    scrollRaf=0;
+    var x=window.scrollX||window.pageXOffset||0;
+    var y=window.scrollY||window.pageYOffset||0;
+    window.parent.postMessage({type:'INLINE_EDIT_SCROLL',scrollX:x,scrollY:y},'*');
+  }
+  window.addEventListener('scroll',function(){
+    if(scrollRaf)return;
+    scrollRaf=requestAnimationFrame(emitScroll);
+  },{passive:true,capture:true});
+  emitScroll();
+  window.addEventListener('message',function(e){
+    if(!e.data||e.data.type!=='INLINE_EDIT_CAPTURE_REQUEST')return;
+    var scrollX=window.scrollX||window.pageXOffset||0;
+    var scrollY=window.scrollY||window.pageYOffset||0;
+    var w=window.innerWidth,h=window.innerHeight;
+    try{
+      var clone=document.documentElement.cloneNode(true);
+      var rm=clone.querySelectorAll('script,link[rel="stylesheet"],style');
+      for(var i=0;i<rm.length;i++){rm[i].remove();}
+      inlineAll(document.documentElement,clone);
+      stripExternal(clone);
+      var html=new XMLSerializer().serializeToString(clone);
+      var svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+w+'" height="'+h+'">'
+        +'<foreignObject width="100%" height="100%">'
+        +'<div xmlns="http://www.w3.org/1999/xhtml" style="width:'+w+'px;height:'+h+'px;overflow:hidden">'
+        +'<div style="transform:translate(-'+scrollX+'px,-'+scrollY+'px);transform-origin:top left">'
+        +html+'</div></div></foreignObject></svg>';
+      var svgUrl='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);
+      var img=new Image();
+      img.onload=function(){
+        var c=document.createElement('canvas');c.width=w;c.height=h;
+        c.getContext('2d').drawImage(img,0,0);
+        window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:c.toDataURL('image/png'),scrollX:scrollX,scrollY:scrollY},'*');
+      };
+      img.onerror=function(){
+        window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:null,scrollX:scrollX,scrollY:scrollY},'*');
+      };
+      img.src=svgUrl;
+    }catch(err){
+      window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:null,scrollX:scrollX,scrollY:scrollY},'*');
+    }
+  });
+})();
+</script></body>
+</html>
