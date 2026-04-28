@@ -1,0 +1,1126 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Industrial Instrumentation &amp; Electrical (I&amp;E) Services | Black Pearl Digital</title>
+  <meta name="description" content="Industrial Instrumentation &amp; Electrical services in Mexico: calibration, field installation, PLC/SCADA control systems, asset management, and technical training. NOM-001-SEDE, ISA, IEC compliant. Guadalajara." />
+  <meta name="keywords" content="industrial instrumentation Mexico, industrial electrical Guadalajara, instrument calibration Mexico, PLC SCADA installation, NOM-001-SEDE compliance, I&E services manufacturing, ISA IEC Mexico, Santech partner Mexico" />
+  <link rel="canonical" href="https://blackpearldigital.mx/en/pages/ie.html" />
+  <link rel="alternate" hreflang="es-MX" href="https://blackpearldigital.mx/pages/ie.html" />
+  <link rel="alternate" hreflang="en-US" href="https://blackpearldigital.mx/en/pages/ie.html" />
+  <link rel="alternate" hreflang="x-default" href="https://blackpearldigital.mx/pages/ie.html" />
+  <link rel="preconnect" href="https://api.fontshare.com" />
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-grotesk@400,500,600,700&f[]=satoshi@400,500,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../css/tokens.css" />
+  <link rel="stylesheet" href="../../css/base.css" />
+  <link rel="stylesheet" href="../../css/components.css" />
+  <script>((function(){if(matchMedia('(prefers-color-scheme:dark)').matches)document.documentElement.setAttribute('data-theme','dark');else document.documentElement.setAttribute('data-theme','light');})());</script>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+  <script src="../../js/main.js" defer></script>
+  <style>
+    /* Sub-service section layout */
+    .ie-section {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(var(--space-8), 5vw, var(--space-16));
+      align-items: start;
+    }
+    @media (max-width: 768px) { .ie-section { grid-template-columns: 1fr; } }
+    .ie-section--reverse { direction: rtl; }
+    .ie-section--reverse > * { direction: ltr; }
+    .ie-section-content { display: flex; flex-direction: column; gap: var(--space-5); }
+
+    .feature-list {
+      display: flex; flex-direction: column; gap: var(--space-3); list-style: none;
+    }
+    .feature-list li {
+      display: flex; align-items: flex-start; gap: var(--space-3);
+      font-size: var(--text-sm); color: var(--color-text-muted); line-height: 1.6;
+    }
+    .feature-list .check {
+      width: 20px; height: 20px; border-radius: 50%;
+      background: var(--color-primary-highlight); color: var(--color-primary);
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0; margin-top: 2px;
+    }
+
+    /* Stat/visual card (dark) */
+    .ie-stat-card {
+      background: linear-gradient(135deg, var(--color-navy) 0%, #0a1a30 100%);
+      border: 1px solid rgba(0,180,200,0.18);
+      border-radius: var(--radius-xl);
+      padding: var(--space-8);
+    }
+    [data-theme='dark'] .ie-stat-card {
+      background: var(--color-surface-2);
+      border-color: var(--color-border);
+    }
+    .ie-stat-eyebrow {
+      font-size: var(--text-xs); font-weight: 700; letter-spacing: 0.1em;
+      text-transform: uppercase; color: var(--color-primary);
+      margin-bottom: var(--space-4); display: flex; align-items: center; gap: var(--space-2);
+    }
+    .ie-stat-number {
+      font-family: var(--font-display); font-size: var(--text-4xl); font-weight: 800;
+      letter-spacing: -0.04em; color: var(--color-primary); line-height: 1; margin-bottom: var(--space-2);
+    }
+    .ie-stat-label {
+      font-weight: 700; font-size: var(--text-base); color: #ffffff; margin-bottom: var(--space-4);
+    }
+    [data-theme='dark'] .ie-stat-label { color: var(--color-text); }
+    .ie-stat-body {
+      font-size: var(--text-sm); color: rgba(255,255,255,0.6); line-height: 1.7;
+    }
+    [data-theme='dark'] .ie-stat-body { color: var(--color-text-muted); }
+
+    /* Standards compliance badges */
+    .standards-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+      gap: var(--space-4);
+    }
+    .standard-badge {
+      background: var(--color-surface-2); border: 1px solid var(--color-border);
+      border-radius: var(--radius-lg); padding: var(--space-4) var(--space-5);
+      text-align: center;
+    }
+    .standard-badge-code {
+      font-family: var(--font-display); font-weight: 800; font-size: var(--text-sm);
+      color: var(--color-primary); letter-spacing: 0.02em; margin-bottom: var(--space-1);
+    }
+    .standard-badge-name {
+      font-size: 11px; color: var(--color-text-faint); line-height: 1.4;
+    }
+
+    /* Sub-service icon cards */
+    .ie-service-cards {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+      gap: var(--space-5);
+    }
+    .ie-card {
+      background: var(--color-surface-2); border: 1px solid var(--color-border);
+      border-radius: var(--radius-lg); padding: var(--space-6);
+      border-top: 3px solid var(--color-primary);
+      transition: box-shadow var(--transition-smooth), transform var(--transition-smooth);
+    }
+    .ie-card:hover { box-shadow: var(--shadow-glow); transform: translateY(-4px); }
+    .ie-card-icon {
+      width: 44px; height: 44px; border-radius: var(--radius-md);
+      background: var(--color-primary-highlight); color: var(--color-primary);
+      display: flex; align-items: center; justify-content: center; margin-bottom: var(--space-4);
+    }
+    .ie-card-title {
+      font-family: var(--font-display); font-weight: 700; font-size: var(--text-base);
+      margin-bottom: var(--space-2); color: var(--color-text);
+    }
+    .ie-card-body { font-size: var(--text-sm); color: var(--color-text-muted); line-height: 1.6; }
+
+    /* Process timeline */
+    .process-timeline {
+      display: flex; flex-direction: column; gap: 0;
+      position: relative;
+    }
+    .process-timeline::before {
+      content: ''; position: absolute; left: 20px; top: 0; bottom: 0;
+      width: 2px; background: linear-gradient(to bottom, var(--color-primary), rgba(0,180,200,0.1));
+    }
+    .timeline-step {
+      display: flex; gap: var(--space-6); padding: var(--space-5) 0; padding-left: var(--space-2);
+      position: relative; z-index: 1;
+    }
+    .timeline-dot {
+      width: 40px; height: 40px; border-radius: 50%; flex-shrink: 0;
+      background: var(--color-navy); border: 2px solid var(--color-primary);
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--font-display); font-weight: 800; font-size: var(--text-xs);
+      color: var(--color-primary); letter-spacing: 0.04em;
+    }
+    [data-theme='dark'] .timeline-dot { background: var(--color-surface-2); }
+    .timeline-content { padding-top: var(--space-2); }
+    .timeline-title {
+      font-family: var(--font-display); font-weight: 700; font-size: var(--text-base);
+      margin-bottom: var(--space-1); color: var(--color-text);
+    }
+    .timeline-body { font-size: var(--text-sm); color: var(--color-text-muted); line-height: 1.6; }
+
+    /* Industries served */
+    .industry-table {
+      width: 100%; border-collapse: collapse;
+      font-size: var(--text-sm);
+    }
+    .industry-table th {
+      text-align: left; padding: var(--space-3) var(--space-4);
+      background: var(--color-surface-2); color: var(--color-text-muted);
+      font-weight: 700; font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em;
+      border-bottom: 2px solid var(--color-border);
+    }
+    .industry-table td {
+      padding: var(--space-3) var(--space-4); border-bottom: 1px solid var(--color-border);
+      color: var(--color-text-muted); vertical-align: top; line-height: 1.5;
+    }
+    .industry-table td:first-child { font-weight: 600; color: var(--color-text); }
+    .industry-table tr:last-child td { border-bottom: none; }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header" role="banner">
+  <div class="container">
+    <nav class="nav" aria-label="Main navigation">
+      <a href="../index.html" class="nav-logo" aria-label="Black Pearl Digital — Home">
+        <svg width="34" height="34" viewBox="0 0 34 34" fill="none" aria-hidden="true">
+          <defs><radialGradient id="pg-ie-en" cx="35%" cy="35%" r="65%"><stop offset="0%" stop-color="#22d4ea"/><stop offset="60%" stop-color="#00b4c8"/><stop offset="100%" stop-color="#006d82"/></radialGradient></defs>
+          <circle cx="17" cy="17" r="17" fill="#060D1F"/>
+          <circle cx="17" cy="17" r="11" fill="url(#pg-ie-en)" opacity="0.9"/>
+          <circle cx="13.5" cy="13" r="3.5" fill="rgba(255,255,255,0.35)"/>
+          <circle cx="17" cy="17" r="5" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+        </svg>
+        <span>Black Pearl<span style="color:var(--color-primary)">.</span></span>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="blog.html">Insights</a></li>
+        <li><a href="ie.html" class="active">I&amp;E Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="../../pages/ie.html" class="lang-toggle" aria-label="Cambiar a Español">
+          <span class="lang-toggle-option">EN</span>
+          <span class="lang-toggle-divider">|</span>
+          <span class="lang-toggle-option lang-toggle-option--inactive">ES</span>
+        </a>
+        <button class="nav-theme-toggle" data-theme-toggle aria-label="Toggle dark/light mode">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a href="contact.html" class="btn btn--primary">Request Pilot</a>
+      </div>
+      <button class="nav-hamburger" aria-label="Open navigation menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </nav>
+  </div>
+  <nav class="mobile-nav container" aria-label="Mobile navigation" style="display:none">
+    <a href="../index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="about.html">About</a>
+    <a href="blog.html">Insights</a>
+    <a href="ie.html">I&amp;E Services</a>
+    <a href="contact.html">Contact</a>
+    <a href="../../pages/ie.html" style="font-size:var(--text-sm);color:var(--color-text-muted);">🌐 Ver en Español</a>
+    <a href="contact.html" class="btn btn--primary">Request Pilot</a>
+  </nav>
+</header>
+
+<main id="main-content">
+
+<!-- PAGE HERO -->
+<section class="page-hero" aria-labelledby="hero-heading">
+  <div class="page-hero-bg" aria-hidden="true"></div>
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb navigation">
+      <a href="../index.html">Home</a>
+      <span aria-hidden="true">/</span>
+      <a href="services.html">Services</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">I&amp;E Services</span>
+    </nav>
+    <div class="eyebrow" style="color:var(--color-primary)">Instrumentation &amp; Electrical</div>
+    <h1 id="hero-heading">The nervous system<br/>of your industrial plant</h1>
+    <p class="page-hero-description">Before any AI model can predict a failure, your assets need to speak. We design, install, and commission the instrumentation and electrical infrastructure that converts physical signals into actionable data — with NOM, ISA, and IEC compliance built in from day one. Available across Mexico through our partnership with Santech Business Solutions LLC.</p>
+  </div>
+</section>
+
+<!-- INTRO — WHY I&E FIRST -->
+<section class="section" aria-labelledby="intro-heading">
+  <div class="container">
+    <div class="ie-section animate-in">
+      <div class="ie-section-content">
+        <div>
+          <div class="eyebrow">The foundation of everything</div>
+          <h2 id="intro-heading">Without instrumentation, there is no data. Without data, there is no AI.</h2>
+          <p style="color:var(--color-text-muted);line-height:1.8;">Most digital transformation projects fail at the most fundamental layer: field data is unreliable, instruments are out of calibration, control loops are undocumented, and PLCs cannot communicate with upper-level systems.</p>
+          <p style="color:var(--color-text-muted);line-height:1.8;">Our Industrial I&amp;E services establish the technical foundation on which Predictive Maintenance, IIoT, and Industrial AI operate — ensuring that every temperature, pressure, flow, vibration, and current signal reaching your system is accurate, continuous, and actionable.</p>
+          <p style="color:var(--color-text-muted);line-height:1.8;">US-based companies operating manufacturing facilities in Mexico can engage through our partner <strong style="color:var(--color-text);">Santech Business Solutions LLC</strong> — your single point of contact for cross-border I&amp;E and Industrial AI projects delivered by our Guadalajara team.</p>
+        </div>
+        <ul class="feature-list" aria-label="I&E service differentiators">
+          <li>
+            <span class="check" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
+            Full compliance with NOM-001-SEDE-2012, NRF-PEMEX, ISA 5.1 / ISA 84, IEC 61511
+          </li>
+          <li>
+            <span class="check" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
+            Certified engineers — deep knowledge of Mexican NOM standards and IEC applied in industrial environments
+          </li>
+          <li>
+            <span class="check" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
+            Native integration with MODBUS, HART, OPC-UA, PROFIBUS, and MQTT protocols
+          </li>
+          <li>
+            <span class="check" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
+            End-to-end service: basic engineering, procurement, installation, calibration, and commissioning
+          </li>
+          <li>
+            <span class="check" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
+            Local team in Guadalajara — response in hours, not weeks
+          </li>
+        </ul>
+        <a href="contact.html" class="btn btn--primary">Assess My Plant</a>
+      </div>
+
+      <div class="ie-stat-card animate-in delay-1">
+        <div class="ie-stat-eyebrow">
+          <i data-lucide="alert-triangle" style="width:14px;height:14px;" aria-hidden="true"></i>
+          Industry Context
+        </div>
+        <div class="ie-stat-number">68%</div>
+        <div class="ie-stat-label">of plants in Mexico operate with instrumentation that lacks a current calibration program</div>
+        <div class="ie-stat-body">
+          <p>According to industrial maintenance sector estimates in Mexico (referenced by CIMAC and SMRP México), the majority of mid-sized manufacturers in the country do not run an active calibration program — leading to operational decisions based on incorrect measurements.</p>
+          <br/>
+          <p><strong style="color:rgba(0,180,200,0.9);">The result:</strong> erroneous temperature, pressure, and flow readings that trigger false alarms, mask real failure conditions, or make it impossible to train accurate AI models.</p>
+          <br/>
+          <p>Before investing in analytics software, your field infrastructure needs to be reliable. That is where our work begins.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SUB-SERVICES: 6 PILLARS -->
+<section class="section section--alt" aria-labelledby="subservices-heading">
+  <div class="container">
+    <div class="section-header animate-in">
+      <div class="eyebrow">Our I&amp;E Services</div>
+      <h2 id="subservices-heading">Six pillars of industrial infrastructure</h2>
+      <p>From transmitter selection to SCADA system integration — we cover the complete instrumentation and control cycle for your plant.</p>
+    </div>
+
+    <div class="ie-service-cards">
+
+      <!-- 1: Process Instrumentation -->
+      <div class="ie-card animate-in">
+        <div class="ie-card-icon"><i data-lucide="gauge" aria-hidden="true" style="width:22px;height:22px;"></i></div>
+        <div class="ie-card-title">Process Instrumentation</div>
+        <div class="ie-card-body">Selection, procurement, installation, and commissioning of temperature, pressure, flow, and level transmitters. HART configuration and integration with process historians. P&amp;ID diagrams per ISA 5.1 standard.</div>
+      </div>
+
+      <!-- 2: Calibration & Preventive Maintenance -->
+      <div class="ie-card animate-in delay-1">
+        <div class="ie-card-icon"><i data-lucide="sliders-horizontal" aria-hidden="true" style="width:22px;height:22px;"></i></div>
+        <div class="ie-card-title">Calibration &amp; Preventive Maintenance</div>
+        <div class="ie-card-body">Calibration traceable to CENAM national standards with certificate issuance. Preventive maintenance programs for field instruments. Documented loop checks per ISA 5.7 and PEMEX procedures.</div>
+      </div>
+
+      <!-- 3: Control Systems -->
+      <div class="ie-card animate-in delay-2">
+        <div class="ie-card-icon"><i data-lucide="cpu" aria-hidden="true" style="width:22px;height:22px;"></i></div>
+        <div class="ie-card-title">PLC / SCADA / HMI Control Systems</div>
+        <div class="ie-card-body">Design, programming, and integration of PLCs (Siemens, Allen-Bradley, Schneider), HMI, and SCADA systems. Industrial network integration: MODBUS RTU/TCP, PROFIBUS DP, EtherNet/IP. Electrical panel and control cabinet configuration.</div>
+      </div>
+
+      <!-- 4: Electrical Asset Management -->
+      <div class="ie-card animate-in delay-3">
+        <div class="ie-card-icon"><i data-lucide="database" aria-hidden="true" style="width:22px;height:22px;"></i></div>
+        <div class="ie-card-title">Electrical Asset Management</div>
+        <div class="ie-card-body">Inventory, tagging, and digital registration of instrumentation assets. Lifecycle planning, condition-based replacement programs, and criticality analysis using RCM methodology. Integration with CMMS platforms.</div>
+      </div>
+
+      <!-- 5: Field Electrical Installation -->
+      <div class="ie-card animate-in delay-4">
+        <div class="ie-card-icon"><i data-lucide="cable" aria-hidden="true" style="width:22px;height:22px;"></i></div>
+        <div class="ie-card-title">Field Electrical Installation</div>
+        <div class="ie-card-body">Complete field instrument installation: wiring, conduit and cable tray routing, impulse tubing, instrument air lines, and control valves. Full NOM-001-SEDE-2012 compliance on all electrical work.</div>
+      </div>
+
+      <!-- 6: Technical Training -->
+      <div class="ie-card animate-in delay-5">
+        <div class="ie-card-icon"><i data-lucide="graduation-cap" aria-hidden="true" style="width:22px;height:22px;"></i></div>
+        <div class="ie-card-title">Technical Training</div>
+        <div class="ie-card-body">Training programs for instrumentation and electrical technicians: PLC operation, P&amp;ID reading, instrument calibration, and fault diagnosis. Delivered in-plant (Guadalajara and metro area) or at the client's facilities.</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- DEEP DIVE: INSTRUMENTATION -->
+<section class="section" id="instrumentation" aria-labelledby="inst-heading">
+  <div class="container">
+    <div class="ie-section animate-in">
+      <div class="ie-section-content">
+        <div>
+          <div class="eyebrow" style="color:var(--color-primary)">Process Instrumentation</div>
+          <h2 id="inst-heading">Accurate measurement as the foundation of operational reliability</h2>
+          <p style="color:var(--color-text-muted);line-height:1.8;">Process instrumentation is the layer where the physical plant becomes data. A poorly specified pressure transmitter, an unmaintained thermocouple, or a miscalibrated flow meter can invalidate years of investment in automation and analytics.</p>
+          <p style="color:var(--color-text-muted);line-height:1.8;">Our team handles the complete engineering scope: from instrument data sheet specifications under ISA 20 standard, to full loop testing and as-built documentation handover.</p>
+        </div>
+        <ul class="feature-list">
+          <li><span class="check" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>Temperature transmitters (PT100, J/K thermocouples), pressure (differential, gauge, absolute), and flow (electromagnetic, ultrasonic, Coriolis)</li>
+          <li><span class="check" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>Level instruments: radar, ultrasonic, and capacitive</li>
+          <li><span class="check" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>HART communication for remote diagnostics of smart field instruments</li>
+          <li><span class="check" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>P&amp;ID drawings and instrument index (tag list) per ISA 5.1</li>
+          <li><span class="check" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>Impulse tubing, manifolds, isolation valves, and purge systems</li>
+          <li><span class="check" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>Hazardous area classification (Zone 0, 1, 2) per IEC 60079 / NOM-022-STPS</li>
+        </ul>
+      </div>
+
+      <div class="ie-stat-card animate-in delay-1">
+        <div class="ie-stat-eyebrow">
+          <i data-lucide="bar-chart-2" style="width:14px;height:14px;" aria-hidden="true"></i>
+          Illustrative Case
+        </div>
+        <div class="ie-stat-number">±0.075%</div>
+        <div class="ie-stat-label">Measurement accuracy required to produce reliable AI model inputs</div>
+        <div class="ie-stat-body">
+          <p>A food and beverage plant in the Guadalajara–Ocotlán corridor was generating false alarms from its predictive maintenance system. Root cause: three temperature transmitters with more than 5°C drift due to lack of calibration. The ML models were interpreting sensor drift as equipment failure signals.</p>
+          <br/>
+          <p><strong style="color:rgba(0,180,200,0.9);">Solution:</strong> Semi-annual calibration program with CENAM-traceable standards + replacement of 7 out-of-spec instruments. False alarms were eliminated within the first calibration cycle.</p>
+          <br/>
+          <p style="font-size:11px;color:rgba(255,255,255,0.35);">Accuracy data are illustrative. Actual results vary by application and equipment.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEEP DIVE: CONTROL SYSTEMS -->
+<section class="section section--alt" id="control" aria-labelledby="ctrl-heading">
+  <div class="container">
+    <div class="ie-section ie-section--reverse animate-in">
+      <div class="ie-section-content">
+        <div>
+          <div class="eyebrow" style="color:#0891b2">Control Systems</div>
+          <h2 id="ctrl-heading">PLC, SCADA, and HMI integrated for modern manufacturing</h2>
+          <p style="color:var(--color-text-muted);line-height:1.8;">A poorly integrated control system is the most common bottleneck in plant digitalization across Mexico. Multi-generation equipment, incompatible protocols, and unsegmented OT architectures make reliable data acquisition nearly impossible.</p>
+          <p style="color:var(--color-text-muted);line-height:1.8;">We design control architectures that connect the plant floor to upper-level systems — from the PLC to the ERP or AI platform — guaranteeing data continuity, OT security, and future scalability.</p>
+        </div>
+        <ul class="feature-list">
+          <li><span class="check" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>PLC programming: Siemens TIA Portal (S7-1200/1500), Allen-Bradley Studio 5000, Schneider EcoStruxure</li>
+          <li><span class="check" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>SCADA design and implementation with iFIX, WinCC, Ignition, or open-source solutions</li>
+          <li><span class="check" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>OPC-UA integration for plant-to-cloud communication compliant with IEC 62541</li>
+          <li><span class="check" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>Electrical cabinet and control panel design with full detail engineering</li>
+          <li><span class="check" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>OT/IT network segmentation compliant with IEC 62443 (industrial cybersecurity)</li>
+          <li><span class="check" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>Safety Instrumented Systems (SIS) per IEC 61511 / ISA 84 for critical process applications</li>
+        </ul>
+      </div>
+
+      <div class="ie-stat-card animate-in delay-1">
+        <div class="ie-stat-eyebrow">
+          <i data-lucide="bar-chart-2" style="width:14px;height:14px;" aria-hidden="true"></i>
+          Illustrative Case
+        </div>
+        <div class="ie-stat-number">3 protocols</div>
+        <div class="ie-stat-label">Unified in a single architecture for a chemical plant in Jalisco</div>
+        <div class="ie-stat-body">
+          <p>A chemical plant in the Guadalajara–El Salto corridor had a Siemens S7-300 PLC (PROFIBUS DP), legacy equipment on MODBUS RTU, and a third-generation DCS with no connectivity to upper-level systems. Process data existed but was inaccessible for analysis.</p>
+          <br/>
+          <p><strong style="color:rgba(0,180,200,0.9);">Solution:</strong> Centralized OPC-UA gateway + historian layer + real-time Grafana dashboards. The operations team gained continuous visibility across all critical assets for the first time — without replacing any existing hardware.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEEP DIVE: ASSET MANAGEMENT -->
+<section class="section" id="assets" aria-labelledby="assets-heading">
+  <div class="container">
+    <div class="ie-section animate-in">
+      <div class="ie-section-content">
+        <div>
+          <div class="eyebrow" style="color:#0e7490">Asset Management</div>
+          <h2 id="assets-heading">From spreadsheets to managed asset lifecycle</h2>
+          <p style="color:var(--color-text-muted);line-height:1.8;">Most mid-sized plants in Mexico manage their instrumentation assets in spreadsheets — or, worse, in the memory of their most experienced technicians. When that technician leaves, so does the knowledge of where each instrument is located, when it was last calibrated, and how critical it is to operations.</p>
+          <p style="color:var(--color-text-muted);line-height:1.8;">We implement asset management systems that centralize all of that information: instrument inventory, calibration history, failure criticality, lifecycle cost, and replacement plan — integrable with your existing CMMS or deployable as a standalone module.</p>
+        </div>
+        <ul class="feature-list">
+          <li><span class="check" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>Complete field survey and inventory of all instrumentation assets</li>
+          <li><span class="check" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>Asset criticality ranking using RCM (Reliability-Centered Maintenance) methodology</li>
+          <li><span class="check" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>Preventive maintenance schedule with intervals based on OEM specs, condition, and criticality</li>
+          <li><span class="check" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>Digital calibration history with CENAM-traceable documentation</li>
+          <li><span class="check" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>Life-cycle cost analysis (LCCA) for repair vs. replace decisions</li>
+          <li><span class="check" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>Integration with SAP PM, IBM Maximo, Infor EAM, or other CMMS platforms</li>
+        </ul>
+      </div>
+
+      <div class="ie-stat-card animate-in delay-1">
+        <div class="ie-stat-eyebrow">
+          <i data-lucide="bar-chart-2" style="width:14px;height:14px;" aria-hidden="true"></i>
+          Typical Impact
+        </div>
+        <div class="ie-stat-number">15–30%</div>
+        <div class="ie-stat-label">Reduction in spare parts inventory through active asset management</div>
+        <div class="ie-stat-body">
+          <p>According to SMRP and ARC Advisory benchmarks for Mexican manufacturing, plants implementing structured asset management reduce spare parts inventory by 15–30% by eliminating reactive emergency purchases and optimizing stock levels based on actual criticality.</p>
+          <br/>
+          <p><strong style="color:rgba(0,180,200,0.9);">The additional benefit:</strong> every asset with a complete history becomes a more reliable input for predictive maintenance models — closing the loop between field instrumentation and AI.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS / HOW WE ENGAGE -->
+<section class="section section--alt" aria-labelledby="process-heading">
+  <div class="container">
+    <div class="section-header animate-in">
+      <div class="eyebrow">How We Work</div>
+      <h2 id="process-heading">From assessment to commissioning in clear stages</h2>
+      <p>No endless consulting phases. No deliverables nobody uses. Each stage produces a concrete, verifiable outcome before moving to the next.</p>
+    </div>
+
+    <div class="grid-2 animate-in" style="gap:clamp(var(--space-8),5vw,var(--space-16));align-items:start;">
+      <div class="process-timeline">
+        <div class="timeline-step">
+          <div class="timeline-dot">01</div>
+          <div class="timeline-content">
+            <div class="timeline-title">Infrastructure Assessment</div>
+            <div class="timeline-body">Field survey of existing instruments, panels, networks, and control systems. Gap analysis against required standards. Deliverable: diagnostic report with prioritized action list.</div>
+          </div>
+        </div>
+        <div class="timeline-step">
+          <div class="timeline-dot">02</div>
+          <div class="timeline-content">
+            <div class="timeline-title">Basic &amp; Detail Engineering</div>
+            <div class="timeline-body">P&amp;ID per ISA 5.1, instrument lists, technical data sheets, single-line electrical diagrams, and loop diagrams. Vendor selection and procurement management.</div>
+          </div>
+        </div>
+        <div class="timeline-step">
+          <div class="timeline-dot">03</div>
+          <div class="timeline-content">
+            <div class="timeline-title">Installation &amp; Construction</div>
+            <div class="timeline-body">Instrument mounting, wiring, conduit and tray routing, impulse tubing, and electrical panels. NOM-001-SEDE-2012 compliance on all work. Technical supervision and field quality control.</div>
+          </div>
+        </div>
+        <div class="timeline-step">
+          <div class="timeline-dot">04</div>
+          <div class="timeline-content">
+            <div class="timeline-title">Calibration &amp; Loop Testing</div>
+            <div class="timeline-body">Calibration of all instruments with CENAM-traceable standards. Complete documented loop tests. Verification of ranges, fault signals, and HART / fieldbus communication.</div>
+          </div>
+        </div>
+        <div class="timeline-step">
+          <div class="timeline-dot">05</div>
+          <div class="timeline-content">
+            <div class="timeline-title">Commissioning &amp; Startup</div>
+            <div class="timeline-body">Functional verification of control systems under real process conditions. Integration with SCADA / historian. Delivery of complete as-built documentation and operations team training.</div>
+          </div>
+        </div>
+        <div class="timeline-step">
+          <div class="timeline-dot">06</div>
+          <div class="timeline-content">
+            <div class="timeline-title">Ongoing Maintenance</div>
+            <div class="timeline-body">Preventive maintenance contracts with scheduled intervals. Periodic calibrations, PLC firmware updates, and field support. Performance reviews against defined KPIs.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="animate-in delay-1">
+        <h3 style="font-size:var(--text-lg);margin-bottom:var(--space-6);">Standards &amp; norms applied</h3>
+        <div class="standards-grid">
+          <div class="standard-badge">
+            <div class="standard-badge-code">NOM-001-SEDE</div>
+            <div class="standard-badge-name">Mexican electrical installation standard — mandatory compliance</div>
+          </div>
+          <div class="standard-badge">
+            <div class="standard-badge-code">ISA 5.1</div>
+            <div class="standard-badge-name">Instrumentation symbols and identification (P&amp;ID)</div>
+          </div>
+          <div class="standard-badge">
+            <div class="standard-badge-code">ISA 84 / IEC 61511</div>
+            <div class="standard-badge-name">Safety Instrumented Systems (SIS)</div>
+          </div>
+          <div class="standard-badge">
+            <div class="standard-badge-code">IEC 60079</div>
+            <div class="standard-badge-name">Electrical equipment in explosive atmospheres</div>
+          </div>
+          <div class="standard-badge">
+            <div class="standard-badge-code">NRF-PEMEX</div>
+            <div class="standard-badge-name">Reference standards for instrumentation in hydrocarbons</div>
+          </div>
+          <div class="standard-badge">
+            <div class="standard-badge-code">IEC 62443</div>
+            <div class="standard-badge-name">Cybersecurity for industrial automation networks</div>
+          </div>
+          <div class="standard-badge">
+            <div class="standard-badge-code">CENAM</div>
+            <div class="standard-badge-name">National metrological traceability for calibration</div>
+          </div>
+          <div class="standard-badge">
+            <div class="standard-badge-code">ISA 20</div>
+            <div class="standard-badge-name">Instrument specification forms (data sheets)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INDUSTRIES TABLE -->
+<section class="section" aria-labelledby="industries-heading">
+  <div class="container">
+    <div class="section-header animate-in">
+      <div class="eyebrow">Industries Served</div>
+      <h2 id="industries-heading">Experience across the sectors that drive Mexican manufacturing</h2>
+    </div>
+
+    <div class="animate-in" style="overflow-x:auto;">
+      <table class="industry-table">
+        <thead>
+          <tr>
+            <th>Sector</th>
+            <th>Critical Variables</th>
+            <th>Common I&amp;E Applications</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Automotive</td>
+            <td>Temperature, pressure, torque, vibration</td>
+            <td>Paint line control, press systems, hardening oven monitoring, MES Tier 1 integration</td>
+          </tr>
+          <tr>
+            <td>Food &amp; Beverage</td>
+            <td>Temperature, flow, level, pH, conductivity</td>
+            <td>Pasteurizer control, CIP/SIP systems, filling lines, HACCP and NOM-251-SSA1 compliance</td>
+          </tr>
+          <tr>
+            <td>Chemical &amp; Petrochemical</td>
+            <td>Pressure, temperature, mass flow, gas analysis</td>
+            <td>Reactor SIS, distillation control, gas detection (ISA 84 / IEC 61511), IEC 60079 hazardous areas</td>
+          </tr>
+          <tr>
+            <td>Energy</td>
+            <td>Vibration, bearing temperature, electrical current</td>
+            <td>Turbine and generator monitoring, high-voltage motor protection, power grid SCADA integration</td>
+          </tr>
+          <tr>
+            <td>Metal-Mechanical</td>
+            <td>Hydraulic pressure, oil temperature, force</td>
+            <td>Hydraulic press control, CNC machining centers, heat treatment furnaces</td>
+          </tr>
+          <tr>
+            <td>Discrete Manufacturing</td>
+            <td>Position, speed, current, torque</td>
+            <td>Assembly line integration, robot control, industrial vision systems</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- TRAINING -->
+<section class="section section--alt" id="training" aria-labelledby="training-heading">
+  <div class="container">
+    <div class="ie-section animate-in">
+      <div class="ie-section-content">
+        <div>
+          <div class="eyebrow" style="color:#155e75">Technical Training</div>
+          <h2 id="training-heading">Your team is the most critical asset in the system</h2>
+          <p style="color:var(--color-text-muted);line-height:1.8;">Instrumentation and control technology fails when the team operating it does not understand it. Our training programs are designed for working technicians and engineers — not recent graduates in a classroom, but people with real equipment who need to solve real problems.</p>
+          <p style="color:var(--color-text-muted);line-height:1.8;">All programs are delivered in Spanish (or bilingual Spanish/English for cross-border teams), at your facilities or our Guadalajara training center, using real process equipment and competency-based assessment.</p>
+        </div>
+        <ul class="feature-list">
+          <li><span class="check" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>Process instrumentation: selection, installation, and field fault diagnosis</li>
+          <li><span class="check" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>Instrument calibration and use of reference standard equipment</li>
+          <li><span class="check" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>Basic and advanced PLC programming (Siemens, Allen-Bradley, Schneider)</li>
+          <li><span class="check" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>P&amp;ID reading and interpretation per ISA 5.1 standard</li>
+          <li><span class="check" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>OT cybersecurity fundamentals for plant technicians</li>
+          <li><span class="check" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>Safety Instrumented Systems (SIS): IEC 61511 concepts and application</li>
+        </ul>
+        <a href="contact.html" class="btn btn--primary">Request a Training Program</a>
+      </div>
+
+      <div class="animate-in delay-1">
+        <div class="ie-stat-card" style="margin-bottom:var(--space-5);">
+          <div class="ie-stat-eyebrow"><i data-lucide="users" style="width:14px;height:14px;" aria-hidden="true"></i>Format</div>
+          <div class="ie-stat-label" style="font-size:var(--text-sm);margin-bottom:var(--space-2);">In-plant (at your facilities)</div>
+          <div class="ie-stat-body">Delivered at your plant, with your equipment, on the shifts and schedules that minimally impact production. Maximum 12 participants per group to guarantee hands-on practice time.</div>
+        </div>
+        <div class="ie-stat-card">
+          <div class="ie-stat-eyebrow"><i data-lucide="map-pin" style="width:14px;height:14px;" aria-hidden="true"></i>GDL Training Center</div>
+          <div class="ie-stat-label" style="font-size:var(--text-sm);margin-bottom:var(--space-2);">Guadalajara Training Center</div>
+          <div class="ie-stat-body">Instrumentation laboratory with real process equipment, multi-brand PLCs, and field simulators. Programs range from 8–40 hours with competency certificates issued on completion.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW I&E CONNECTS TO THE BPD PLATFORM -->
+<section class="section" aria-labelledby="connect-heading">
+  <div class="container">
+    <div class="section-header animate-in">
+      <div class="eyebrow">The Complete Circle</div>
+      <h2 id="connect-heading">I&amp;E is the starting point, not the destination</h2>
+      <p>Instrumentation and electrical services do not exist in silos — they are the layer on which Black Pearl Digital builds its complete Industrial AI platform.</p>
+    </div>
+
+    <div class="grid-4 animate-in">
+      <div class="result-card" style="text-align:left;border-top:3px solid var(--color-primary);">
+        <div class="result-number" style="font-size:var(--text-xl);">I&amp;E</div>
+        <div class="result-label">Instrumentation, wiring, PLCs, and control systems — the infrastructure layer for reliable data.</div>
+      </div>
+      <div class="result-card" style="text-align:left;border-top:3px solid #0891b2;">
+        <div class="result-number" style="font-size:var(--text-xl);">IIoT</div>
+        <div class="result-label">Sensor connectivity, edge computing, and real-time data pipelines to cloud or historian.</div>
+      </div>
+      <div class="result-card" style="text-align:left;border-top:3px solid #0e7490;">
+        <div class="result-number" style="font-size:var(--text-xl);">PdM</div>
+        <div class="result-label">ML models trained on your field data to predict failures before they happen.</div>
+      </div>
+      <div class="result-card" style="text-align:left;border-top:3px solid #155e75;">
+        <div class="result-number" style="font-size:var(--text-xl);">Industrial AI</div>
+        <div class="result-label">Anomaly detection, process optimization, and computer vision — built on reliable field data.</div>
+      </div>
+    </div>
+
+    <p class="animate-in" style="text-align:center;margin-top:var(--space-8);color:var(--color-text-muted);font-size:var(--text-sm);max-width:600px;margin-left:auto;margin-right:auto;">Most Industrial AI vendors arrive at your plant assuming the instrumentation layer already exists. We build it — or audit it — before writing a single line of code.</p>
+  </div>
+</section>
+
+<!-- SANTECH CROSS-BORDER SECTION -->
+<section class="section section--alt" aria-labelledby="crossborder-heading">
+  <div class="container">
+    <div class="ie-section animate-in">
+      <div class="ie-section-content">
+        <div>
+          <div class="eyebrow" style="color:var(--color-primary)">Cross-Border Partnership</div>
+          <h2 id="crossborder-heading">US companies with Mexico operations — we make it simple</h2>
+          <p style="color:var(--color-text-muted);line-height:1.8;">Managing I&amp;E projects across the US-Mexico border involves challenges that go beyond technical expertise: vendor qualification, local labor law, regulatory compliance, and cross-cultural project management. Our partnership structure is designed to remove those friction points.</p>
+          <p style="color:var(--color-text-muted);line-height:1.8;"><strong style="color:var(--color-text);">Santech Business Solutions LLC</strong> serves as your US-based commercial and technical interface, while Black Pearl Digital executes all in-plant work from our Guadalajara base — giving you a single accountable partner for projects that span both sides of the border.</p>
+        </div>
+        <ul class="feature-list">
+          <li><span class="check" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>Single US point of contact (Santech LLC) for all commercial and contractual matters</li>
+          <li><span class="check" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>Mexican NOM, IMSS, and labor regulation compliance fully managed on our end</li>
+          <li><span class="check" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>Bilingual project management and reporting (Spanish &amp; English)</li>
+          <li><span class="check" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>Field execution from Guadalajara — same-day site response across Jalisco and ZMJG</li>
+          <li><span class="check" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>Documentation and deliverables in US-standard formats (ISA, IEEE, NEC cross-referenced)</li>
+        </ul>
+        <a href="contact.html" class="btn btn--primary">Start a Conversation</a>
+      </div>
+
+      <div class="ie-stat-card animate-in delay-1">
+        <div class="ie-stat-eyebrow">
+          <i data-lucide="globe" style="width:14px;height:14px;" aria-hidden="true"></i>
+          Who This Serves
+        </div>
+        <div class="ie-stat-number" style="font-size:var(--text-2xl);line-height:1.2;">US–MX<br/>Operations</div>
+        <div class="ie-stat-label">Manufacturing companies with plants in Mexico looking for a qualified local I&amp;E partner</div>
+        <div class="ie-stat-body">
+          <p>Whether you are a Tier 1 automotive supplier, a chemical company with a Jalisco facility, or a food and beverage brand operating maquiladoras — our cross-border model gives you local expertise without the overhead of building an in-country technical team from scratch.</p>
+          <br/>
+          <p><strong style="color:rgba(0,180,200,0.9);">Common entry points:</strong> plant I&amp;E audit, calibration program setup, PLC integration project, or a full greenfield I&amp;E scope paired with a Predictive Maintenance pilot.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section" aria-label="Call to action">
+  <div class="container">
+    <div class="cta-banner animate-in">
+      <div class="cta-banner-text">
+        <h2>How many instruments in your plant have not been calibrated in the past year?</h2>
+        <p>We conduct a no-cost rapid assessment of your instrumentation infrastructure — identifying the most critical gaps before they become unplanned downtime or bad data in your AI systems.</p>
+      </div>
+      <div class="cta-banner-actions">
+        <a href="contact.html" class="btn btn--primary btn--lg">
+          Request Free Assessment
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="services.html" class="btn btn--navy btn--lg">View All Services</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer" aria-label="Site footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="../index.html" class="nav-logo" style="color:#ffffff;margin-bottom:var(--space-4)">
+          <svg width="28" height="28" viewBox="0 0 34 34" fill="none" aria-hidden="true">
+            <circle cx="17" cy="17" r="17" fill="#060D1F"/>
+            <circle cx="17" cy="17" r="11" fill="#00b4c8" opacity="0.9"/>
+            <circle cx="13.5" cy="13" r="3.5" fill="rgba(255,255,255,0.35)"/>
+          </svg>
+          <span>Black Pearl<span style="color:var(--color-primary)">.</span></span>
+        </a>
+        <p class="footer-tagline">Industrial AI for the next era of Mexican manufacturing. From Guadalajara to the world.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul class="footer-links" role="list">
+          <li><a href="services.html#pdm">Predictive Maintenance</a></li>
+          <li><a href="services.html#ai">Industrial AI</a></li>
+          <li><a href="services.html#iiot">Industrial IIoT</a></li>
+          <li><a href="services.html#dt">Digital Transformation</a></li>
+          <li><a href="ie.html">Instrumentation &amp; Electrical</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul class="footer-links" role="list">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="blog.html">Insights</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="footer-links" role="list">
+          <li><a href="mailto:hello@blackpearldigital.mx">hello@blackpearldigital.mx</a></li>
+          <li style="color:rgba(255,255,255,0.4);font-size:var(--text-xs);padding-top:var(--space-2);">Guadalajara, Jalisco, México</li>
+        </ul>
+        <div style="margin-top:var(--space-5)">
+          <a href="contact.html" class="btn btn--primary" style="width:100%;justify-content:center;">Request Pilot</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copyright">© 2026 Black Pearl Digital. All rights reserved.</p>
+      <div style="display:flex;gap:var(--space-5)">
+        <a href="#" style="font-size:var(--text-xs);color:rgba(255,255,255,0.35);">Privacy Notice</a>
+        <a href="#" style="font-size:var(--text-xs);color:rgba(255,255,255,0.35);">Terms of Use</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script data-pplx-inline-edit>
+(function () {
+  if (window === window.top) return;
+
+  const allowedParentOrigins = ["https://www.perplexity.ai","https://perplexity.ai","https://testing.perplexity.ai","https://staging.perplexity.ai","https://*.preview.i.perplexity.ai","http://localhost:3000","http://127.0.0.1:3000","http://localhost:5173","http://127.0.0.1:5173"];
+  const MAX_FONT_BYTES = 500 * 1024;
+  const MAX_TOTAL_FONT_BYTES = 2 * 1024 * 1024;
+  let scrollForwarding = false;
+  let scrollRaf = 0;
+  let trustedTopOrigin = null;
+
+  // Allow entries like "https://*.preview.i.perplexity.ai" — the wildcard
+  // matches a single DNS label (no dots), so "https://*.foo" cannot stretch
+  // across multiple labels.
+  function matchesAllowedOrigin(origin) {
+    if (!origin) return false;
+    for (const entry of allowedParentOrigins) {
+      if (!entry.includes("*")) {
+        if (entry === origin) return true;
+        continue;
+      }
+      const pattern = new RegExp(
+        "^" +
+          entry.replace(/[.+?^${}()|[\]\\]/g, "\\$&").replace(/\*/g, "[^.]+") +
+          "$",
+      );
+      if (pattern.test(origin)) return true;
+    }
+    return false;
+  }
+
+  // Trust decision: when the sender is same-origin-visible (event.origin is a
+  // real origin like https://www.perplexity.ai) we trust event.origin directly.
+  // When event.origin is "null" (opaque broker srcdoc), we fall back to the
+  // broker's stamped `parentOrigin` to identify the top window. The fallback
+  // is claim-only — we rely on the browser's native `targetOrigin` enforcement
+  // on the response path (see postToTrustedTop) to ensure replies can't be
+  // delivered to anyone but the actual top window of that claimed origin.
+  function getTrustedParentOrigin(event) {
+    const forwardedParentOrigin =
+      typeof event.data.parentOrigin === "string" ? event.data.parentOrigin : null;
+    const parentOrigin = event.origin === "null" ? forwardedParentOrigin : event.origin;
+    return matchesAllowedOrigin(parentOrigin) ? parentOrigin : null;
+  }
+
+  // All responses go to window.top with targetOrigin = the allowlisted origin.
+  // An attacker that iframes us inside their own null-origin broker can claim
+  // any parentOrigin they like, but the browser will drop the reply whenever
+  // the real top's origin doesn't match — so the screenshot never leaves.
+  function postToTrustedTop(message) {
+    if (!trustedTopOrigin) return;
+    try {
+      window.top.postMessage(message, trustedTopOrigin);
+    } catch (_error) {}
+  }
+
+  function inlineAll(original, clone) {
+    if (original.nodeType !== 1 || clone.nodeType !== 1) return;
+
+    try {
+      const computedStyle = getComputedStyle(original);
+      // cssText on a computed style is the serialized declaration in modern
+      // Chromium/Safari — a single read beats enumerating ~400 longhand
+      // properties. Firefox returns "" here, so we fall back on empty.
+      const serialized = computedStyle.cssText;
+      if (serialized) {
+        clone.style.cssText = serialized;
+      } else {
+        const parts = new Array(computedStyle.length);
+        for (let index = 0; index < computedStyle.length; index += 1) {
+          const property = computedStyle[index];
+          parts[index] = `${property}:${computedStyle.getPropertyValue(property)};`;
+        }
+        clone.style.cssText = parts.join("");
+      }
+    } catch (_error) {}
+
+    const originalChildren = original.children;
+    const clonedChildren = clone.children;
+    for (
+      let index = 0;
+      index < originalChildren.length && index < clonedChildren.length;
+      index += 1
+    ) {
+      inlineAll(originalChildren[index], clonedChildren[index]);
+    }
+  }
+
+  function extractFontUrl(srcValue) {
+    const matches = [
+      ...srcValue.matchAll(
+        /url\(["']?([^"')]+)["']?\)(?:\s*format\(["']?([^"')]+)["']?\))?/gi,
+      ),
+    ];
+    if (matches.length === 0) return null;
+    const woff2 = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff2"));
+    if (woff2) return woff2[1];
+    const woff = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff"));
+    if (woff) return woff[1];
+    return matches[0][1];
+  }
+
+  // Cache resolved font URL -> data URI across captures. Fonts on a page
+  // essentially never change, and a batch run emits multiple captures back to
+  // back — without this we'd refetch + re-base64 every time.
+  const fontDataUriCache = new Map();
+  const SRC_DECLARATION_RE = /src\s*:\s*[^;}]+/i;
+
+  async function fetchAsDataUri(url) {
+    if (fontDataUriCache.has(url)) return fontDataUriCache.get(url);
+    let dataUri = null;
+    try {
+      const response = await fetch(url, { mode: "cors", credentials: "omit" });
+      if (response.ok) {
+        const blob = await response.blob();
+        if (blob.size <= MAX_FONT_BYTES) {
+          dataUri = await new Promise((resolve) => {
+            const reader = new FileReader();
+            reader.onloadend = () =>
+              resolve(typeof reader.result === "string" ? reader.result : null);
+            reader.onerror = () => resolve(null);
+            reader.readAsDataURL(blob);
+          });
+        }
+      }
+    } catch (_error) {
+      dataUri = null;
+    }
+    fontDataUriCache.set(url, dataUri);
+    return dataUri;
+  }
+
+  function collectFontFaceRuleTexts() {
+    const rules = [];
+    for (const sheet of document.styleSheets) {
+      let cssRules;
+      try {
+        cssRules = sheet.cssRules;
+      } catch (_error) {
+        continue;
+      }
+      if (!cssRules) continue;
+      for (const rule of cssRules) {
+        const cssText = rule.cssText || "";
+        if (cssText.startsWith("@font-face")) rules.push(cssText);
+      }
+    }
+    return rules;
+  }
+
+  async function buildInlinedFontCss() {
+    const ruleTexts = collectFontFaceRuleTexts();
+    if (ruleTexts.length === 0) return null;
+
+    const resolved = ruleTexts.map((cssText) => {
+      if (!SRC_DECLARATION_RE.test(cssText)) return null;
+      const srcMatch = cssText.match(/src\s*:\s*([^;}]+)[;}]/i);
+      if (!srcMatch) return null;
+      const url = extractFontUrl(srcMatch[1]);
+      if (!url) return null;
+      try {
+        return { cssText, url: new URL(url, document.baseURI).href };
+      } catch (_error) {
+        return null;
+      }
+    });
+
+    const dataUris = await Promise.all(
+      resolved.map((entry) => (entry ? fetchAsDataUri(entry.url) : Promise.resolve(null))),
+    );
+
+    const inlined = [];
+    let totalBytes = 0;
+    for (let index = 0; index < resolved.length; index += 1) {
+      const entry = resolved[index];
+      const dataUri = dataUris[index];
+      if (!entry || !dataUri) continue;
+      const approxBytes = dataUri.length * 0.75;
+      if (totalBytes + approxBytes > MAX_TOTAL_FONT_BYTES) break;
+      totalBytes += approxBytes;
+      inlined.push(entry.cssText.replace(SRC_DECLARATION_RE, `src: url("${dataUri}")`));
+    }
+    return inlined.length > 0 ? inlined.join("\n") : null;
+  }
+
+  function stripExternal(clone) {
+    const images = clone.querySelectorAll("img");
+    for (let index = 0; index < images.length; index += 1) {
+      const src = images[index].getAttribute("src");
+      if (src && !src.startsWith("data:")) images[index].removeAttribute("src");
+    }
+
+    const elements = clone.querySelectorAll("*");
+    for (let index = 0; index < elements.length; index += 1) {
+      const style = elements[index].style.cssText;
+      if (style && style.includes("url(")) {
+        elements[index].style.cssText = style.replace(
+          /url\(["']?(?!data:)[^)"']*["']?\)/gi,
+          "none",
+        );
+      }
+    }
+  }
+
+  function emitScroll() {
+    scrollRaf = 0;
+    if (!scrollForwarding) return;
+    postToTrustedTop({
+      type: "INLINE_EDIT_SCROLL",
+      scrollX: window.scrollX,
+      scrollY: window.scrollY,
+    });
+  }
+
+  window.addEventListener(
+    "scroll",
+    function () {
+      if (!scrollForwarding || scrollRaf) return;
+      scrollRaf = requestAnimationFrame(emitScroll);
+    },
+    { passive: true, capture: true },
+  );
+
+  async function handleCaptureRequest(event) {
+    const requestId = event.data.requestId;
+    const scrollX = window.scrollX;
+    const scrollY = window.scrollY;
+    const width = window.innerWidth;
+    const height = window.innerHeight;
+
+    function postResult(dataUrl) {
+      postToTrustedTop({
+        type: "INLINE_EDIT_SCREENSHOT_RESULT",
+        requestId,
+        dataUrl,
+        scrollX,
+        scrollY,
+      });
+    }
+
+    try {
+      // Wait for any pending web fonts to resolve so both inline metrics and
+      // the @font-face inlining below see the same loaded faces.
+      if (document.fonts && document.fonts.ready) {
+        try {
+          await document.fonts.ready;
+        } catch (_error) {}
+      }
+
+      const clone = document.documentElement.cloneNode(true);
+      inlineAll(document.documentElement, clone);
+
+      const removedNodes = clone.querySelectorAll("script,link[rel=\"stylesheet\"],style");
+      for (let index = 0; index < removedNodes.length; index += 1) {
+        removedNodes[index].remove();
+      }
+
+      stripExternal(clone);
+
+      // Re-embed web fonts as data-URI @font-face rules so the SVG rasterizer
+      // can resolve them — external font URLs aren't fetched during
+      // foreignObject rendering, which would otherwise force a fallback face
+      // and change text metrics.
+      const inlinedFontCss = await buildInlinedFontCss();
+      if (inlinedFontCss) {
+        const styleEl = document.createElement("style");
+        styleEl.textContent = inlinedFontCss;
+        const head = clone.querySelector("head");
+        if (head) head.appendChild(styleEl);
+        else clone.insertBefore(styleEl, clone.firstChild);
+      }
+
+      const html = new XMLSerializer().serializeToString(clone);
+      const svg =
+        `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}">` +
+        '<foreignObject width="100%" height="100%">' +
+        `<div xmlns="http://www.w3.org/1999/xhtml" style="width:${width}px;height:${height}px;overflow:hidden">` +
+        `<div style="transform:translate(-${scrollX}px,-${scrollY}px);transform-origin:top left">` +
+        html +
+        "</div></div></foreignObject></svg>";
+      const svgUrl = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+      const image = new Image();
+      image.onload = function () {
+        const canvas = document.createElement("canvas");
+        canvas.width = width;
+        canvas.height = height;
+        canvas.getContext("2d").drawImage(image, 0, 0);
+        postResult(canvas.toDataURL("image/png"));
+      };
+      image.onerror = function () {
+        postResult(null);
+      };
+      image.src = svgUrl;
+    } catch (_error) {
+      postResult(null);
+    }
+  }
+
+  window.addEventListener("message", function (event) {
+    if (!event.data) return;
+    // Only accept messages from the direct parent frame. Blocks sibling /
+    // unrelated-window postMessage senders that could otherwise reach us.
+    if (event.source !== window.parent) return;
+
+    const trustedParentOrigin = getTrustedParentOrigin(event);
+    if (!trustedParentOrigin) return;
+    trustedTopOrigin = trustedParentOrigin;
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_START") {
+      scrollForwarding = true;
+      emitScroll();
+      return;
+    }
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_STOP") {
+      scrollForwarding = false;
+      if (scrollRaf) cancelAnimationFrame(scrollRaf);
+      scrollRaf = 0;
+      return;
+    }
+
+    if (event.data.type !== "INLINE_EDIT_CAPTURE_REQUEST") return;
+
+    handleCaptureRequest(event);
+  });
+})();
+
+</script></body>
+</html>

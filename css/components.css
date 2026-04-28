@@ -50,6 +50,7 @@
   font-weight: 500;
   color: var(--color-text-muted);
   border-radius: var(--radius-md);
+  white-space: nowrap;
   transition: color var(--transition-interactive), background var(--transition-interactive);
 }
 .nav-links a:hover, .nav-links a.active {
